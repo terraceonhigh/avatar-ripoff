@@ -37,3 +37,7 @@ More stars fell from the sky in the past moons, and for a moment the world took 
 The people did more fishing now, because the fish had grown fatter since their mother's time. Behind her left eye, something in X'La received a radiogram, and her brain was read, destructively, with cinnamint juice at her fingers.
 
 The data went into a script, and it bumped a few downstream values up and/or down. It was hard to isolate how one sample in one second impacted the rest.
+
+Kot'lin came back before sundown, with a net full of wildefish and Zephyr flying low to the ground, so the air carried as much as his wings did. Kot'lin handed most of the catch to the fishmonger, and tomorrow the berry-pickers will bring a bladderful for her hearth. The fishmonger told her she should hurry on into the town.
+
+X'La was at the Chief's, and little V'im held her perfectly still hand. He buried his face in his knees. They both smelled of cinnamint. The rite was supposed to be that night, but the boy wouldn't leave her, so it took three days for X'La to be sent to the Tallest Tree, where the birds would spread her across the land.
