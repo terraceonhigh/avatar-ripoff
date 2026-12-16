@@ -8,13 +8,30 @@ She checked her battery gauge, all full from the blue star. Reaction mass still 
 
 And so the mission went. She spent the middle stretch of it thinking very hard about which of the 10^18 bossa nova chords was her favorite.
 
-[Avatar rip-off]
+The survey drone did not have a mind, ethically because it was cruel to send a mind out of society without expectation of return, legally because *A. Drone v. The Customs* was a landmark case. A. Drone ate the planet it was on, built a ship with it, and flew to court to lodge her complaint. Everyone generally agreed that she had the intelligence to be in court, though her manners were entirely another matter.
 
-The survey drone did not have a mind, ethically because it was cruel to send a mind out of society without expectation of return, legally because *A. Drone v. The Customs* was a landmark case. A. Drone ate the planet it was on and flew to court to lodge her complaint, everyone generally agreed that it was rather gluttonous of her.
+The drone on the third planet looked at a rock, licked it with its chemo-corder, and printed a small crystal of the thing. So it was called Obtanium, it was purple and grew in downward strokes and that was all that was special about it.
 
-...the mineral was called [Obtainium](https://obtainium.imranr.dev/), it was purple and grew in downward strokes and that was all that was special about it.
+About fifty years later, Prospekt-D found another ship, with tattoos she couldn't read, and not a single word in all the 1000 languages she had in her databanks. Did not sound like the 6000 languages, who went extinct around when the humans figured out putting sound on wax cylinders, either.
 
-Engineer Imran woke up from hypersleep expecting a frontier, because he did not read the manual before getting fridged.
+The alien ship had a spinning gravity-drum, and one very large engine at the back. It seemed existentially important to somebody. Prospekt sent it a clip from the bossa nova studio. The ship stayed alongside for another week and then exploded with a whimper.
 
-[Genocide ensues]
+On Calyx, which was what they called the third planet now, Engineer Imran thawed from hypersleep expecting a dusty frontier, because he did not read the manual before getting fridged. They touched down on a cosmodrome with an asphalt runway, made from synth-crude fabricated on-site. 
 
+---
+
+The drone had already released its cyano-nanobots when a subroutine crossed a threshold. They did not need to do much, just two percent less oxygen and a tempering of the CO2 content for human habitation. Most of the nanobots decided to not pass on the licensed macrobot plasmid add-on. Those who didn't, grew into the kilometre-tall combines that spent the last fifty years mumbling to themselves, because combines aren't supposed to work unless there is a human at the saddle. It was a good safety feature.
+
+Imran was responsible for herding a hundred combines to build a highway bypass, to connect a future resort to the present cosmodrome. One of the combines was yoked to a drone carrier, with arresting wires for recovering returning drones. Word of advice: Don't fix what ain't broken.
+
+And please do not be alarmed by the presence of a fleet carrier in what is otherwise a perfectly civil work party. However, I do implore you to mourn how first they got away with putting seatbelts and hardhats on a working man, and then every single piece of PPE after that. Its job was mostly to be there for the adjusters and to save the occasional life from a stray asteroid.
+
+---
+
+Kot'lin grew up listening to her mother sing. Most songs were about which leaves were good for medicine, or which way to tie a knot so it held you fast to the Zephyr and the other sky-dragons. She sang the leaf-songs most to her own children, who took to the stanza on cinnamint making coughing better. Her mother said, before she died, that the cough was not always like this.
+
+She had a sister too, who was called X'La. Her mother told her that a hunting party found X'La toddling in the southern fields wearing strange ragged clothes, near where that star fell from the sky and turned the ground black. The hunters took pity on her, and took her home to the tribe.
+
+More stars fell from the sky in the past moons, and for a moment the world took on a rumble other than Her heartbeat. It was but a tremor, and X'La went on butchering a sabrebeest. Kot'lin would be home from fishing by eclipse. The people did more fishing now, because the fish had grown fatter since their mother's time.
+
+Behind her left eye, something in X'La received a radiogram, and her brain was read, destructively, in front of her nephew.
