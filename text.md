@@ -1,4 +1,4 @@
-<---! Content Warning: Colonial Trauma--->
+<!-- Content Warning: Colonial Trauma -->
 
 Prospekt-D was a fully autonomous survey ship travelling at an economical one-quarter of lightspeed. 
 
