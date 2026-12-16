@@ -1,3 +1,5 @@
+<---! Content Warning: Colonial Trauma--->
+
 Prospekt-D was a fully autonomous survey ship travelling at an economical one-quarter of lightspeed. 
 
 The ship woke up from hibernation, yawned, and stretched her solar panels to take in the star's warm blue glow. The automated system reminded her to look at the third planet from the star, and to judge if a survey drone should be launched.
