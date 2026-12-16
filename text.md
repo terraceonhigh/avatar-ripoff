@@ -10,7 +10,7 @@ And so the mission went. She spent the middle stretch of it thinking very hard a
 
 The survey drone did not have a mind, ethically because it was cruel to send a mind out of society without expectation of return, legally because *A. Drone v. The Customs* was a landmark case. A. Drone ate the planet it was on, built a ship with it, and flew to court to lodge her complaint. Everyone generally agreed that she had the intelligence to be in court, though her manners were entirely another matter.
 
-The drone on the third planet looked at a rock, licked it with its chemo-corder, and printed a small crystal of the thing. So it was called Obtanium, it was purple and grew in downward strokes and that was all that was special about it.
+The drone on the third planet looked at a rock, licked it with its chemo-corder, and printed a small crystal of the thing. So it was called Obtainium, it was purple and grew in downward strokes and that was all that was special about it.
 
 About fifty years later, Prospekt-D found another ship, with tattoos she couldn't read, and not a single word in all the 1000 languages she had in her databanks. Did not sound like the 6000 languages, who went extinct around when the humans figured out putting sound on wax cylinders, either.
 
@@ -28,10 +28,12 @@ And please do not be alarmed by the presence of a fleet carrier in what is other
 
 ---
 
-Kot'lin grew up listening to her mother sing. Most songs were about which leaves were good for medicine, or which way to tie a knot so it held you fast to the Zephyr and the other sky-dragons. She sang the leaf-songs most to her own children, who took to the stanza on cinnamint making coughing better. Her mother said, before she died, that the cough was not always like this.
+X'La grew up listening to her mother sing. Most songs were about which leaves were good for medicine, or which way to tie a knot so it held you fast to the Zephyr and the other sky-dragons. She sang the leaf-songs most to her nephew, who took to the stanza on cinnamint making coughing better. Her mother said, before she died, that the cough was not always like this.
 
-She had a sister too, who was called X'La. Her mother told her that a hunting party found X'La toddling in the southern fields wearing strange ragged clothes, near where that star fell from the sky and turned the ground black. The hunters took pity on her, and took her home to the tribe.
+Her sister was called Kot'lin. Kot'lin looked more like their mother, who told them in her softest song that a hunting party found X'La toddling in the southern fields wearing strange ragged clothes, near where that star fell from the sky and turned the ground black. The hunters took pity on her, and took her home to the tribe and that was how she came home.
 
-More stars fell from the sky in the past moons, and for a moment the world took on a rumble other than Her heartbeat. It was but a tremor, and X'La went on butchering a sabrebeest. Kot'lin would be home from fishing by eclipse. The people did more fishing now, because the fish had grown fatter since their mother's time.
+More stars fell from the sky in the past moons, and for a moment the world took on a rumble other than Her heartbeat. It was but a tremor, and X'La went on grinding the town's cinnamint. Despite what the Chief thought of him, her nephew was a good help in the apothecary. Kot'lin would be home from fishing by eclipse, and then X'La would head to her mate, who never said anything horrible about her provenance. 
 
-Behind her left eye, something in X'La received a radiogram, and her brain was read, destructively, in front of her nephew.
+The people did more fishing now, because the fish had grown fatter since their mother's time. Behind her left eye, something in X'La received a radiogram, and her brain was read, destructively, with cinnamint juice at her fingers.
+
+The data went into a script, and it bumped a few downstream values up and/or down. It was hard to isolate how one sample in one second impacted the rest.
