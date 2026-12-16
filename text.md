@@ -22,9 +22,7 @@ On Calyx, which was what they called the third planet now, Engineer Imran thawed
 
 The drone had already released its cyano-nanobots when a subroutine crossed a threshold. They did not need to do much, just two percent less oxygen and a tempering of the CO2 content for human habitation. Most of the nanobots decided to not pass on the licensed macrobot plasmid add-on. Those who didn't, grew into the kilometre-tall combines that spent the last fifty years mumbling to themselves, because combines aren't supposed to work unless there is a human at the saddle. It was a good safety feature.
 
-Imran was responsible for herding a hundred combines to build a highway bypass, to connect a future resort to the present cosmodrome. One of the combines was yoked to a drone carrier, with arresting wires for recovering returning drones. Word of advice: Don't fix what ain't broken.
-
-And please do not be alarmed by the presence of a fleet carrier in what is otherwise a perfectly civil work party. However, I do implore you to mourn how first they got away with putting seatbelts and hardhats on a working man, and then every single piece of PPE after that. Its job was mostly to be there for the adjusters and to save the occasional life from a stray asteroid.
+Imran was responsible for herding a hundred combines to build a highway bypass, to connect a future resort to the present cosmodrome. One of the combines was yoked to a weapons platform. Its job was mostly to be there to satisfy adjusters and shoot the occasional stray asteroid.
 
 ---
 
